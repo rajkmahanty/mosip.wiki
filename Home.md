@@ -1,0 +1,3 @@
+Welcome to the mosip wiki!
+
+This is DevOps Setup ...
